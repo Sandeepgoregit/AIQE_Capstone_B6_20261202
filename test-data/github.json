@@ -1,0 +1,19 @@
+{
+  "repository": {
+    "owner": "microsoft",
+    "name": "TypeScript",
+    "fullName": "microsoft/TypeScript"
+  },
+  "profile": {
+    "username": "microsoft",
+    "displayName": "Microsoft"
+  },
+  "search": {
+    "query": "TypeScript",
+    "expectedRepository": "microsoft/TypeScript"
+  },
+  "invalidRepository": {
+    "owner": "microsoft",
+    "name": "capstone-repository-that-does-not-exist-928347"
+  }
+}

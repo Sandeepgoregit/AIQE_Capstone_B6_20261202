@@ -1,0 +1,369 @@
+AIQE FINAL CAPSTONE PROJECT 
+
+PLAYWRIGHT + TYPESCRIPT FRAMEWORK FOR GITHUB UI/API AUTOMATION, AI, AND CI 
+
+PROJECT OBJECTIVE 
+
+Develop a maintainable GitHub automation framework in Playwright that showcases: 
+
+✓ UI Automation 
+
+✓ API Automation 
+
+✓ Page Object Model (POM) 
+
+✓ BasePage 
+
+✓ Utility Classes 
+
+✓ API Service Layer 
+
+✓ Configuration Management 
+
+✓ Test Data Management 
+
+✓ AI-Assisted Development 
+
+✓ Responsible AI 
+
+✓ CI using GitHub Actions 
+
+This capstone demonstrates project readiness, framework design skills, and preparedness for client interviews. 
+
+APPLICATION UNDER TEST 
+
+UI 
+
+https://github.com 
+
+API 
+
+https://api.github.com 
+
+IMPLEMENTATION APPROACH 
+
+Analyze Requirements 
+
+↓ 
+
+Design Test Scenarios 
+
+↓ 
+
+Build the Framework 
+
+↓ 
+
+UI Automation 
+
+↓ 
+
+API Automation 
+
+↓ 
+
+Review with AI 
+
+↓ 
+
+Run in CI 
+
+↓ 
+
+Document the Solution 
+
+↓ 
+
+Present, Demonstrate, and Complete the Viva 
+
+ 
+
+UI AUTOMATION: MINIMUM REQUIREMENTS 
+
+Automate at least three meaningful UI scenarios. 
+
+Possible scenarios 
+
+✓ Search for a Public Repository 
+
+✓ Validate a User Profile 
+
+✓ Verify Repository Details 
+
+✓ Navigate After Authentication 
+
+✓ Test an Unsuccessful Repository Search 
+
+Include 
+
+✓ Page Object Model 
+
+✓ BasePage 
+
+✓ Assertions 
+
+✓ Screenshots 
+
+ 
+
+API AUTOMATION: MINIMUM REQUIREMENTS 
+
+Automate at least three meaningful API scenarios. 
+
+Possible scenarios 
+
+✓ Retrieve the Authenticated User 
+
+✓ Retrieve Repository Details 
+
+✓ Retrieve a Repository List 
+
+✓ Create a Repository 
+
+✓ Verify a Failed Repository Request 
+
+Verify 
+
+✓ Status Codes 
+
+✓ Response Fields 
+
+✓ Business Data 
+
+✓ Error Responses 
+
+Implement with 
+
+✓ Service Layer 
+
+✓ Environment Variables 
+
+✓ Reusable Methods 
+
+ 
+
+COMBINED UI + API SCENARIO 
+
+Implement at least one end-to-end scenario that combines API and UI automation. 
+
+Recommended flow 
+
+Create a Repository via API 
+
+↓ 
+
+Open the Repository in the UI 
+
+↓ 
+
+Verify Its Details 
+
+↓ 
+
+Delete It via API 
+
+ 
+
+FRAMEWORK REQUIREMENTS 
+
+Configuration 
+
+✓ .env 
+
+✓ env.ts 
+
+Test Data 
+
+✓ JSON 
+
+UI Framework 
+
+✓ POM 
+
+✓ BasePage 
+
+API Framework 
+
+✓ Service Layer 
+
+Utilities 
+
+✓ ScreenshotUtil 
+
+✓ DataUtil (Optional) 
+
+Design the framework for reuse, maintainability, and future growth. 
+
+ 
+
+AI USAGE GUIDELINES 
+
+Use AI to support 
+
+✓ Requirement Reviewer 
+
+✓ Test Designer 
+
+✓ Code Generator 
+
+✓ Code Reviewer 
+
+✓ Framework Advisor 
+
+✓ Debugging Assistant 
+
+Required workflow 
+
+Generate 
+
+↓ 
+
+Review 
+
+↓ 
+
+Validate 
+
+↓ 
+
+Use 
+
+Remember: AI-generated output is not automatically correct. 
+
+RESPONSIBLE AI 
+
+✓ Never share access tokens with AI tools 
+
+✓ Keep secrets out of Git repositories 
+
+✓ Review all AI-generated code 
+
+✓ Verify AI-generated test scenarios 
+
+✓ Apply human judgment before using any output (HITL) 
+
+CONTINUOUS INTEGRATION REQUIREMENTS 
+
+Configure GitHub Actions to: 
+
+✓ Install project dependencies 
+
+✓ Install the required Playwright browsers 
+
+✓ Run the automated tests 
+
+✓ Publish test reports 
+
+REQUIRED DELIVERABLES 
+
+✓ Requirement Review 
+
+✓ Test Scenarios / Test Cases 
+
+✓ UI Automation 
+
+✓ API Automation 
+
+✓ POM 
+
+✓ BasePage 
+
+✓ Service Layer 
+
+✓ Configuration Management 
+
+✓ JSON Test Data 
+
+✓ Utility Classes 
+
+✓ Screenshots / Reports 
+
+✓ GitHub Actions Workflow 
+
+✓ README 
+
+✓ AI Usage Evidence 
+
+✓ Responsible AI Checklist 
+
+✓ Presentation 
+
+✓ Demo 
+
+✓ Viva Readiness 
+
+COMPLETION CRITERIA 
+
+A successful capstone will show: 
+
+✓ Reliable UI test execution 
+
+✓ Reliable API test execution 
+
+✓ Relevant, meaningful assertions 
+
+✓ A maintainable framework design 
+
+✓ Reusable framework components 
+
+✓ Secure Configuration 
+
+✓ AI-Assisted Engineering 
+
+✓ Responsible AI Usage 
+
+✓ CI Execution 
+
+✓ Clear Documentation 
+
+✓ Confident Presentation 
+
+ 
+
+CLOSING NOTE 
+
+This capstone is about more than automating GitHub. 
+
+It is an opportunity to demonstrate: 
+
+✓ Requirement Analysis 
+
+✓ Test Design 
+
+✓ Framework Engineering 
+
+✓ Playwright UI & API Skills 
+
+✓ AI-Assisted Quality Engineering 
+
+✓ Continuous Integration 
+
+✓ Technical Communication 
+
+✓ Client Interview Readiness 
+
+Begin with a focused scope. 
+
+Build the solution in small increments. 
+
+Apply AI thoughtfully and responsibly. 
+
+Refine the solution continuously. 
+
+Required Workflow: 
+
+Generate 
+
+↓ 
+
+Review 
+
+↓ 
+
+Validate 
+
+↓ 
+
+Use 
+
+ 
