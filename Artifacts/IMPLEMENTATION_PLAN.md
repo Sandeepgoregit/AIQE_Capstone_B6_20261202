@@ -64,13 +64,13 @@ Follow these steps in order and tick items only when the evidence exists. Detail
 
 ### Step 6 — Verify CI
 
-- [ ] Push the current project branch and confirm the GitHub Actions workflow runs for the intended branch/PR.
-- [x] Confirm workflow configuration installs dependencies and Chromium, runs the test suite, and uploads the Playwright report after failures unless cancelled.
+- [x] Push the current project branch and confirm the GitHub Actions workflow runs for the intended branch/PR.
+- [x] Confirm CI installs dependencies and Chromium, runs the test suite, and uploads the Playwright report after failures unless cancelled.
 - [x] Explicitly set `RUN_DESTRUCTIVE_TESTS=false` for the CI test step.
-- [x] Locate the prior successful run and report artifact; verify its commit before using it as current-project evidence.
+- [x] Confirm the lifecycle test is skipped by default and record the successful workflow run and report artifact.
 
 **Complete when:** a successful CI run and its uploaded report are available as evidence.
-**Phase 6 status 2026-12-08:** workflow configured and prior run verified, but phase remains incomplete for the current project version. The available successful run (#1, `42c9bbcc53e59133af75140544b4d3595cc9a3a3`) is for the earlier “Initialize Playwright project” commit, so it does not validate the current workspace changes. The current branch has uncommitted changes; no commit or push was made.
+**Phase 6 completed 2026-12-08:** workflow run [#2](https://github.com/Sandeepgoregit/AIQE_Capstone_B6_20261202/actions/runs/48006736832) passed on `main` at commit `23afbc21133580fb820afceb7749295e7ef65ae1`. CI installed dependencies and Chromium, ran all 7 tests (6 passed, lifecycle test skipped), and uploaded the [Playwright report artifact](https://github.com/Sandeepgoregit/AIQE_Capstone_B6_20261202/actions/runs/48006736832/artifacts/16143708176) (artifact ID `16143708176`).
 
 ### Step 7 — Finish responsible-AI and project documentation
 
