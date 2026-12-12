@@ -1,19 +1,48 @@
 {
-  "repository": {
-    "owner": "microsoft",
-    "name": "TypeScript",
-    "fullName": "microsoft/TypeScript"
-  },
-  "profile": {
-    "username": "microsoft",
-    "displayName": "Microsoft"
-  },
-  "search": {
-    "query": "TypeScript",
-    "expectedRepository": "microsoft/TypeScript"
-  },
-  "invalidRepository": {
-    "owner": "microsoft",
-    "name": "capstone-repository-that-does-not-exist-928347"
-  }
+  "repositories": [
+    {
+      "owner": "microsoft",
+      "name": "TypeScript",
+      "fullName": "microsoft/TypeScript",
+      "titlePattern": "TypeScript",
+      "screenshotName": "repository-details-typescript"
+    },
+    {
+      "owner": "octocat",
+      "name": "Hello-World",
+      "fullName": "octocat/Hello-World",
+      "titlePattern": "Hello-World",
+      "screenshotName": "repository-details-hello-world"
+    }
+  ],
+  "profiles": [
+    {
+      "username": "microsoft",
+      "displayName": "Microsoft"
+    },
+    {
+      "username": "github",
+      "displayName": "GitHub"
+    }
+  ],
+  "searches": [
+    {
+      "query": "TypeScript",
+      "expectedRepository": "microsoft/TypeScript"
+    },
+    {
+      "query": "Hello-World",
+      "expectedRepository": "octocat/Hello-World"
+    }
+  ],
+  "invalidRepositories": [
+    {
+      "owner": "microsoft",
+      "name": "capstone-repository-that-does-not-exist-928347"
+    },
+    {
+      "owner": "octocat",
+      "name": "capstone-repository-that-does-not-exist-739184"
+    }
+  ]
 }

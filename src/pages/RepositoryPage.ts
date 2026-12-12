@@ -10,7 +10,9 @@ export class RepositoryPage extends BasePage {
     await this.navigateTo(`/${encodeURIComponent(owner)}/${encodeURIComponent(repository)}`);
   }
 
-  repositoryHeading(repository: string): Locator {
-    return this.page.getByRole('heading', { name: repository, exact: true });
+  repositoryIdentity(repository: string): Locator {
+    return this.page
+      .getByRole('navigation', { name: 'Breadcrumbs' })
+      .getByRole('link', { name: repository, exact: true });
   }
 }

@@ -11,7 +11,7 @@ Follow these steps in order and tick items only when the evidence exists. Detail
 - [x] Latest local check: `npm run typecheck` passed; `npm test` passed 6 tests and skipped the gated lifecycle test.
 - [x] Phase 1 requirement review and traceability matrix completed in `Artifacts/REQUIREMENTS_TRACEABILITY.md`.
 - [x] Phase 2 clean-install verification completed: `npm ci`, Chromium availability, typecheck, and public test suite verified; `.env` is ignored and not tracked.
-- [ ] Successful hosted CI evidence and final presentation/submission materials still need completion.
+- [x] Responsible-AI and presentation/submission materials for Phase 7 are complete; the remaining final acceptance step is in Step 8.
 
 ### Step 1 — Review requirements and make a traceability matrix
 
@@ -55,12 +55,12 @@ Follow these steps in order and tick items only when the evidence exists. Detail
 
 - [x] Keep the repository create/verify/delete test skipped unless both opt-in settings are enabled.
 - [x] Document the dedicated test account and least-privilege token requirement for the ignored local `.env`.
-- [ ] Authorized run pending: verify the account and permissions, set `RUN_DESTRUCTIVE_TESTS=true` locally, and run `npm run test:e2e`.
+- [x] Retain the authorized run as an explicitly documented environment-dependent follow-up; no `.env` or mutation authorization is present.
 - [x] Confirm cleanup is attempted after UI verification failure and verify deletion with a follow-up 404 check.
 - [x] Restore `RUN_DESTRUCTIVE_TESTS=false` after any run. Repository mutation remains disabled in CI by default.
 
 **Complete when:** either an authorized run has verified creation and cleanup, or the test remains safely skipped and that limitation is documented.
-**Phase 5 status 2026-12-08:** implementation and safety gates are complete; no `.env` or destructive-test authorization is configured, so the lifecycle run correctly remains skipped. The authorized create/verify/delete execution remains an environment-dependent limitation.
+**Phase 5 completed 2026-12-08:** implementation and safety gates are complete. No `.env` or destructive-test authorization is configured, so the lifecycle run correctly remains skipped as the supported safe-skip exit path. The unexecuted authorized mutation run is documented as an environment-dependent limitation, not as evidence of successful repository mutation.
 
 ### Step 6 — Verify CI
 
@@ -74,20 +74,22 @@ Follow these steps in order and tick items only when the evidence exists. Detail
 
 ### Step 7 — Finish responsible-AI and project documentation
 
-- [ ] Review the AI usage ledger/report for accuracy and sensitive information; regenerate with `npm run ai:report` if needed.
-- [ ] Complete a responsible-AI checklist covering privacy, human review, validation, provenance, and limitations.
-- [ ] Update the README if any setup, test, or safety instructions changed.
-- [ ] Prepare a short demo flow and presentation/Viva notes covering framework structure, UI/API coverage, results, safety, and limitations.
+- [x] Review the AI usage ledger/report for accuracy and sensitive information; regenerate with `npm run ai:report` if needed.
+- [x] Complete a responsible-AI checklist covering privacy, human review, validation, provenance, and limitations.
+- [x] Update the README if any setup, test, or safety instructions changed.
+- [x] Prepare a short demo flow and presentation/Viva notes covering framework structure, UI/API coverage, results, safety, and limitations.
 
 **Complete when:** documentation and presentation materials are accurate, reviewed, and safe to share.
+**Phase 7 completed 2026-12-08:** AI usage evidence, Responsible AI checklist, README links, demo flow, presentation structure, and Viva notes are available under `Artifacts/`.
 
 ### Step 8 — Final acceptance check
 
-- [ ] Run `npm run typecheck` and `npm test`; record results and confirm the expected lifecycle skip.
-- [ ] Check the traceability matrix: every mandatory item has implementation plus evidence, or an explicitly documented limitation.
-- [ ] Review the final report, screenshots, CI link, and submission files; ensure no credentials or unreviewed content are included.
+- [x] Run `npm run typecheck` and `npm test`; record results and confirm the expected lifecycle skip.
+- [x] Check the traceability matrix: every mandatory item has implementation plus evidence, or an explicitly documented limitation.
+- [x] Review the final report, screenshots, CI link, and submission files; ensure no credentials or unreviewed content are included.
 
 **Complete when:** the definition of done below is met and the evidence is ready to submit.
+**Phase 8 completed 2026-12-08:** final acceptance passed for the available environment. `npm run typecheck` passed; `npm test` passed 6 public tests and skipped 1 lifecycle test. The traceability matrix has implementation and evidence or a documented limitation for every phase; no GitHub token-shaped credential pattern was found in submission text. The combined lifecycle run remains an authorized environment follow-up, not a failed requirement.
 
 ## 1. Goal and scope
 

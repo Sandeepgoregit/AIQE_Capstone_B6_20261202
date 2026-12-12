@@ -9,15 +9,18 @@ interface AuthenticatedUserResponse {
   login: string;
 }
 
+// This destructive test runs only when credentials and explicit opt-in are configured.
 test.skip(
   !env.githubToken || !env.runDestructiveTests,
   'Requires GITHUB_TOKEN and RUN_DESTRUCTIVE_TESTS=true; creates and deletes a private repository.',
 );
 
+// Verify the full repository lifecycle: create through the API, confirm in the UI, and clean up.
 test('creates a repository through the API, verifies it in UI, then deletes it', async ({
   githubApi,
   repositoryPage,
 }) => {
+  // Resolve the authenticated account so the repository is created under the correct owner.
   const userResponse = await githubApi.getAuthenticatedUser();
   expect(userResponse.status()).toBe(200);
   const user = await userResponse.json() as AuthenticatedUserResponse;
@@ -25,6 +28,7 @@ test('creates a repository through the API, verifies it in UI, then deletes it',
   let created = false;
 
   try {
+    // Create a private repository with an initialized README.
     const createResponse = await githubApi.createRepository({
       name: repositoryName,
       private: true,
@@ -33,9 +37,11 @@ test('creates a repository through the API, verifies it in UI, then deletes it',
     expect(createResponse.status()).toBe(201);
     created = true;
 
+    // Confirm that the newly created repository is visible in the GitHub UI.
     await repositoryPage.open(user.login, repositoryName);
-    await expect(repositoryPage.repositoryHeading(repositoryName)).toBeVisible();
+    await expect(repositoryPage.repositoryIdentity(repositoryName)).toBeVisible();
   } finally {
+    // Always remove the test repository and verify that it no longer exists.
     if (created) {
       const deleteResponse = await githubApi.deleteRepository(user.login, repositoryName);
       expect(deleteResponse.status()).toBe(204);

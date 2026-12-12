@@ -18,37 +18,43 @@ interface ErrorResponse {
   message: string;
 }
 
-test('gets public repository details', async ({ githubApi }) => {
-  const response = await githubApi.getRepository(
-    githubData.repository.owner,
-    githubData.repository.name,
-  );
-  expect(response.status()).toBe(200);
+// Run the same repository contract checks against every dataset entry.
+for (const repositoryData of githubData.repositories) {
+  test(`gets public repository details for ${repositoryData.fullName}`, async ({ githubApi }) => {
+    const response = await githubApi.getRepository(repositoryData.owner, repositoryData.name);
+    expect(response.status()).toBe(200);
 
-  const repository = await response.json() as RepositoryResponse;
-  expect(repository.full_name).toBe(githubData.repository.fullName);
-  expect(repository.name).toBe(githubData.repository.name);
-  expect(repository.private).toBe(false);
-  expect(repository.default_branch).toBeTruthy();
-});
+    const repository = await response.json() as RepositoryResponse;
+    expect(repository.full_name).toBe(repositoryData.fullName);
+    expect(repository.name).toBe(repositoryData.name);
+    expect(repository.private).toBe(false);
+    expect(repository.default_branch).toBeTruthy();
+  });
+}
 
-test('gets a public user profile', async ({ githubApi }) => {
-  const response = await githubApi.getUser(githubData.profile.username);
-  expect(response.status()).toBe(200);
+// Run the same organization profile checks against every dataset entry.
+for (const profileData of githubData.profiles) {
+  test(`gets public profile details for ${profileData.username}`, async ({ githubApi }) => {
+    const response = await githubApi.getUser(profileData.username);
+    expect(response.status()).toBe(200);
 
-  const user = await response.json() as UserResponse;
-  expect(user.login.toLowerCase()).toBe(githubData.profile.username);
-  expect(user.type).toBe('Organization');
-  expect(user.public_repos).toBeGreaterThan(0);
-});
+    const user = await response.json() as UserResponse;
+    expect(user.login.toLowerCase()).toBe(profileData.username);
+    expect(user.type).toBe('Organization');
+    expect(user.public_repos).toBeGreaterThan(0);
+  });
+}
 
-test('returns a clear not-found error for an unknown repository', async ({ githubApi }) => {
-  const response = await githubApi.getRepository(
-    githubData.invalidRepository.owner,
-    githubData.invalidRepository.name,
-  );
-  expect(response.status()).toBe(404);
+// Run the not-found contract against each deliberately invalid repository.
+for (const invalidRepository of githubData.invalidRepositories) {
+  test(`returns a clear not-found error for ${invalidRepository.owner}/${invalidRepository.name}`, async ({ githubApi }) => {
+    const response = await githubApi.getRepository(
+      invalidRepository.owner,
+      invalidRepository.name,
+    );
+    expect(response.status()).toBe(404);
 
-  const error = await response.json() as ErrorResponse;
-  expect(error.message).toBe('Not Found');
-});
+    const error = await response.json() as ErrorResponse;
+    expect(error.message).toBe('Not Found');
+  });
+}

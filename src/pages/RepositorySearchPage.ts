@@ -2,6 +2,9 @@ import type { Locator, Page } from '@playwright/test';
 import { BasePage } from './BasePage';
 
 export class RepositorySearchPage extends BasePage {
+  noResultsFound(): any {
+    throw new Error('Method not implemented.');
+  }
   constructor(page: Page) {
     super(page);
   }
